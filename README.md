@@ -124,7 +124,7 @@ Twitter-Sentiment-Analysis/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/Twitter-Sentiment-Analysis.git
+git clone https://github.com/krishnagarg2710/Twitter-Sentiment-Analysis.git
 ```
 
 ### 2. Navigate to the Project Directory
@@ -173,7 +173,7 @@ streamlit run app.py --server.address 0.0.0.0 --server.port $PORT --server.headl
 
 Add your live Render application URL here:
 
-**Live Demo:** [Your Render Application URL]
+**Live Demo:** https://twitter-sentiment-analysis-1-7jng.onrender.com
 
 ## Future Enhancements
 
